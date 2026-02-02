@@ -1,0 +1,39 @@
+.line{
+    background-color: rgb(5, 103, 5);
+    padding: 1px;
+}
+
+.evara{
+    width: 150px;
+}
+.love{
+    width: 300px;
+    height: 300px;
+}
+.carousel-item img {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+.btn-light:hover{
+    background-color:#D5E408;
+}
+.btn-light:hover{
+    background-color: #e8f802;
+}
+.Accessories{
+    margin-top: -250px;
+    margin-left: 20px;
+}
+.Autumn{
+    margin-left: 20px;
+}
+.Autumn1{
+    margin-left: 20px;
+}
+.col-md-9 {
+        width: 83%;
+        margin-left: 113px;
+        margin-bottom: 20px;
+        padding-left: -100px;
+    }
